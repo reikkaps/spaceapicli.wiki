@@ -2,14 +2,11 @@
 
 ## Polybar https://github.com/polybar/polybar
 
-Add following lines to your Polybar configfile:
+__Add following lines to your Polybar configfile:__
 
-> [module/labstatus]
-> type = custom/script
-> exec = ~/bin/SpaceApiCli.py 
-> interval = 300
-> ;format-prefix = ""
-> ;format-prefix-foreground = ${colors.foreground-alt}
-> format-underline = ${colors.secondary}
-> click-middle = ~/bin/SpaceApiCli.py 
-> click-right = ~/bin/SpaceApiCli.py -w
+   [module/labstatus]
+   type = custom/script
+   exec = ~/bin/SpaceApiCli.py 
+   interval = 300
+   click-middle = ~/bin/SpaceApiCli.py 
+   click-right = ~/bin/SpaceApiCli.py -w
